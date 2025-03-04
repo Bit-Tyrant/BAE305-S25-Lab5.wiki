@@ -38,14 +38,26 @@ By: Zachary Lloyd, Andrew Meade, Z Uruakpa
 ## Assembly Procedures
 ***
 
+***
+### Part 1
+***
 The circuits and the program was set up in alignment with 
 
 <img src=https://github.com/user-attachments/assets/80ae837e-4e65-45e1-b14d-66983d44be7f width=25%>
 
 *Image 1.* The circuit setup for Part 1, as depicted by Dr. Jarro on the whiteboard.
 
+***
+### Part 2
+***
+
 <img src=https://github.com/user-attachments/assets/ef9f782e-d7cd-409d-9127-90daf088d06e width=25%>
+
 *Image 2.* The circuit setup for Part 2, as depicted by Dr. Jarro on the whiteboard
+
+***
+### Part 3
+***
 
 
 ***
@@ -67,6 +79,7 @@ The circuits and the program was set up in alignment with
 ***
 
 <img src=https://github.com/user-attachments/assets/d70e2625-8bf1-456c-92da-ec89b4b787b1 width=25%>
+
 *Image 3.* Blinking LED
 
 ***
@@ -74,9 +87,11 @@ The circuits and the program was set up in alignment with
 ***
 
 <img src=https://github.com/user-attachments/assets/7dcfa8f1-f0b2-4c22-87d7-7920d059c6fd width=25%>
+
 *Image 4.* Potentiometer controlled, LED turned off.
 
 <img src=https://github.com/user-attachments/assets/fd1d3333-3487-45cf-9051-80d2a4599de5 width=25%>
+
 *Image 5.* Potentiometer controlled, LED bright.
 
 ***
@@ -88,6 +103,7 @@ The circuits and the program was set up in alignment with
 ***
 
 <img src=https://github.com/user-attachments/assets/1dd60698-d97c-4953-895b-9403840bc07b width=25%>
+
 *Image 6.* Oscilloscope reading the signal of the potentiometer, demonstrating the steps of PWM.
 
 
