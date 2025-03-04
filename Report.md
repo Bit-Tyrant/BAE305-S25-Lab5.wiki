@@ -14,15 +14,24 @@ By: Zachary Lloyd, Andrew Meade, Z Uruakpa
 ***
 
 •	A 330Ω resistor
+
 •	An oscilloscope
+
 •	A Computer running Arduino IDE
+
 •	SparkFun Inventor’s kit
-o	RedBoard
-o	Photoresistor
-o	An LED
-o	A 10 kΩ potentiometers
-o	A momentary button
-o	Resistors: 10 kΩ
+
+&nbsp; o	RedBoard
+
+&nbsp; o	Photoresistor
+
+&nbsp; o	An LED
+
+&nbsp; o	A 10 kΩ potentiometers
+
+&nbsp; o	A momentary button
+
+&nbsp; o	Resistors: 10 kΩ
 
 
 ***
