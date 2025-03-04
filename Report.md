@@ -37,6 +37,8 @@ By: Zachary Lloyd, Andrew Meade, Z Uruakpa
 ***
 ## Assembly Procedures
 ***
+![20250220_145623](https://github.com/user-attachments/assets/80ae837e-4e65-45e1-b14d-66983d44be7f)
+![20250220_143442](https://github.com/user-attachments/assets/ef9f782e-d7cd-409d-9127-90daf088d06e)
 
 
 ***
@@ -50,6 +52,10 @@ By: Zachary Lloyd, Andrew Meade, Z Uruakpa
 ***
 ## Test Procedure and Results
 ***
+![20250220_144321](https://github.com/user-attachments/assets/d70e2625-8bf1-456c-92da-ec89b4b787b1)
+![20250220_150731](https://github.com/user-attachments/assets/7dcfa8f1-f0b2-4c22-87d7-7920d059c6fd)
+![20250220_155418](https://github.com/user-attachments/assets/fd1d3333-3487-45cf-9051-80d2a4599de5)
+![20250220_155621](https://github.com/user-attachments/assets/1dd60698-d97c-4953-895b-9403840bc07b)
 
 
 ***
