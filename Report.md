@@ -19,6 +19,8 @@ By: Zachary Lloyd, Andrew Meade, Z Uruakpa
 
 •	A Computer running Arduino IDE
 
+•       Black pen cap
+
 •	SparkFun Inventor’s kit
 
 &nbsp; o	RedBoard
@@ -59,6 +61,10 @@ The circuits and the program was set up in alignment with
 ### Part 3
 ***
 
+
+***
+### Part 4
+***
 
 ***
 ## Test Equipment
