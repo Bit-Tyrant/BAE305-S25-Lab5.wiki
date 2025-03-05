@@ -79,10 +79,11 @@ The circuits and the program was set up in alignment with
 ***
 ## Test Procedure and Results
 ***
-
+ 
 ***
 ### Part 1
 ***
+The first part of the lab required students to create a blinking LED code. We did this with a simple assembled circuit comprising of an LED, resistor  by assembling the redboard with an LED, 
 
 <img src=https://github.com/user-attachments/assets/d70e2625-8bf1-456c-92da-ec89b4b787b1 width=25%>
 
