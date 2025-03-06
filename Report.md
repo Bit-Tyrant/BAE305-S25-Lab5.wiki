@@ -7,6 +7,9 @@ By: Zachary Lloyd, Andrew Meade, Z Uruakpa
 
 
 
+
+
+
 ***
 ## Materials
 
@@ -51,6 +54,9 @@ The circuits and the program was set up in alignment with
 *Image 2.* The circuit setup for Part 2, as depicted by Dr. Jarro on the whiteboard
 
 ### Part 3
+
+
+
 
 
 ### Part 4
@@ -103,6 +109,9 @@ The team then went ahead to observe its signal using an oscilloscope with differ
 ***
 ## Discussion
 
+
+
+
 ***
 __Part 1 Discussion Questions__
 
@@ -144,4 +153,8 @@ The signal has a wider pulse width or thinner based on the turning potentiometer
 
 ***
 ## Conclusion
+
+
+
+
 ***
