@@ -78,13 +78,13 @@ We used the circuit as above, but witched our LED to be connected to a PWM pin o
 ## Test Procedure and Results
 ### Part 1
 The first part of the lab required students to create a blinking LED code. We did this with a simple assembled circuit comprising of an LED and 330Ω resistor connected in series to ground and pin 13 (as shown in the image below)
-We used our arduino uno program to run the example code 'Blink' and adjusted the delay in the code to a point where the light was still blinking but appeared to be constantly illuminated because of persistence of vision. After some trial and error, the value that gave the desired results was 12 blinks per second. Any slower, and the LED would appear to be blinking visibly as we had gone beyond the rate for persistence of vision.
+We used our arduino uno program to run the example code 'Blink' and adjusted the delay in the code to a point where the light was still blinking but appeared to be constantly illuminated because of persistence of vision. After some trial and error, the value that gave the desired results was 12 millisecond delay. Any longer of a delay, and the LED would appear to be blinking visibly as we had gone beyond the rate for persistence of vision.
 
 <img src=https://github.com/user-attachments/assets/d70e2625-8bf1-456c-92da-ec89b4b787b1 width=25%>
 
 *Image 3.* Blinking LED
 ### Part 2
-The second part of the lab used the same circuit schematic as Part 1 but required us to connect a potentiometer to the circuit. Our code was adjusted to accommodate and register the potentiometer to control the LEd and our Baud Rate was confirmed to be 9600bps on the serial monitor as required from the lab instructions
+The second part of the lab used the same circuit schematic as Part 1 but required us to connect a potentiometer to the circuit. Our code was adjusted to accommodate and register the potentiometer to control the LED and our Baud Rate was confirmed to be 9600bps on the serial monitor as required from the lab instructions
 
 
 <img src=https://github.com/user-attachments/assets/7dcfa8f1-f0b2-4c22-87d7-7920d059c6fd width=25%>
@@ -95,18 +95,131 @@ The second part of the lab used the same circuit schematic as Part 1 but require
 
 *Image 5.* Potentiometer controlled, LED bright.
 
+Below is our modified code used to operate the LED with the potentiometer:
+
+// the setup function runs once when you press reset or power the board
+void setup() {
+  // initialize serial communication at 9600 bits per second:
+  Serial.begin(9600);
+
+
+  // initialize digital pin LED_BUILTIN as an output:
+  pinMode(LED_BUILTIN, OUTPUT);
+}
+
+
+// the loop function runs over and over again forever
+void loop() {
+  // Read the analog input on pin A0
+  int sensorValue = analogRead(A0);
+
+
+  // Print the potentiometer value to the Serial Monitor
+  Serial.println(sensorValue);
+
+
+  // Map the potentiometer value (0-1023) to a delay range (100 ms to 1000 ms)
+  int blinkDelay = map(sensorValue, 0, 1023, 100, 1000);
+
+
+  // Blink the LED with the delay set by the potentiometer
+  digitalWrite(LED_BUILTIN, HIGH);  // turn the LED on (HIGH is the voltage level)
+  delay(blinkDelay);                // wait for the mapped delay time
+  digitalWrite(LED_BUILTIN, LOW);   // turn the LED off by making the voltage LOW
+  delay(blinkDelay);                // wait for the mapped delay time
+}
+
+
 ### Part 3
 In part 3, we followed the lab instructions by "using the same program from part 2 and replacing the potentiometer with a photoresistor in series with a 10kΩ resistor."
 We then attempted to find the minimum and maximum analog values given by the photoresistor by blocking it with different objects. We found that blocking the photoresistor with a black pen cap gave us our minimum value of 1 and leaving the photoresistor unobstructed gave us a maximum value of 956
-Lastly, we adjusted our code (as required per lab instructions) using if else statements to turn the LED on only when brightness levels were low as sensed by the photoresistor. This was repeated and worked perfectly each time.
+Lastly, we adjusted our code using if else statements to turn the LED on only when brightness levels were low as sensed by the photoresistor, to simulate a night light. This was repeated and worked perfectly several times. Below is our modified "Night Light" Code:
+
+// the setup function runs once when you press reset or power the board
+void setup() {
+  // initialize serial communication at 9600 bits per second:
+  Serial.begin(9600);
+
+
+  // initialize digital pin LED_BUILTIN as an output:
+  pinMode(LED_BUILTIN, OUTPUT);
+}
+
+
+// the loop function runs over and over again forever
+void loop() {
+  // Read the analog input on pin A0
+  int sensorValue = analogRead(A0);
+
+
+  // Print the potentiometer value to the Serial Monitor
+  Serial.println(sensorValue);
+
+
+  // Map the potentiometer value (0-1023) to a delay range (100 ms to 1000 ms)
+  int blinkDelay = map(sensorValue, 0, 1023, 100, 1000);
+  // initialize digital pin LED_BUILTIN as an output.
+
+
+  if (blinkDelay<100)
+  {
+    digitalWrite(LED_BUILTIN, HIGH);
+  }
+  else
+  {
+   digitalWrite(LED_BUILTIN, LOW);
+  }
+}
+
 
 ### Part 4
-Repeating the same circuit from part 2 and changing the LED pin to PWM capable on, the team was able to map voltage values from the potentiometer to values between 0 to 255 using the given function map.
+Repeating the same circuit from part 2 and changing the LED pin to PWM capable on, our team was able to map voltage values from the potentiometer to values between 0 to 255 using the given function map. This allowed us to use the analog input of adjusting the potentiometer to convert to a digital PWM signal so we could smoothly raise and lower the brightness of the LED.
 The team then went ahead to observe its signal using an oscilloscope with different adjusted brightness levels of the LED
 
 <img src=https://github.com/user-attachments/assets/1dd60698-d97c-4953-895b-9403840bc07b width=25%>
 
 *Image 6.* Oscilloscope reading the signal of the potentiometer, demonstrating the steps of PWM.
+
+Below is our modified code for adjusting LED brightness with the potentiometer:
+
+// the setup function runs once when you press reset or power the board
+void setup() {
+  // initialize serial communication at 9600 bits per second:
+  Serial.begin(9600);
+
+
+
+
+  // initialize digital pin LED_BUILTIN as an output:
+  pinMode(PIN6, OUTPUT);
+}
+
+
+
+
+// the loop function runs over and over again forever
+void loop() {
+  // Read the analog input on pin A0
+  int sensorValue = analogRead(A0);
+
+
+
+
+  // Print the potentiometer value to the Serial Monitor
+  Serial.println(sensorValue);
+
+
+
+
+  // Map the potentiometer value (0-1023) to a delay range (100 ms to 1000 ms)
+  int blinkDelay = map(sensorValue, 0, 1023, 0, 255);
+
+
+
+
+analogWrite(PIN6, blinkDelay);
+}
+
 
 
 ***
@@ -122,32 +235,35 @@ Your LED flashes with a delay from the uploaded code. Decrease this delay (after
 
 a.     What is the value of your delay now? 12 milliseconds
 
-b.     What field may this “persistence of vision” play a greater role in? Anything with an LED light, especially photography, with frames per second
+b.     What field may this “persistence of vision” play a greater role in? Anything with an LED light display or something that uses a porjector, especially films, with frames per second, as well as computer displays, for example with framerates being considered an important aspect of video game graphics.
 
-c.      Discuss this further in your lab report. … 
+
 
 ***
 __Part 2 Discussion Questions__
 ***
 
 a.     What is the difference between an analog and a digital signal?
-An analog signal is continuous. A digital signal is made up of 1s and 0s, ons and offs.
+An analog signal is continuous. A digital signal is made up of discrete values such as 1s and 0s, ons and offs, etc.
 
 b.     In your lab report, list a few examples of real-world examples that can be described by an analog signal. Likewise, what are the two states which can be conveyed by a digital signal?
-An analog clock that has its hands move smoothly around its face
+Examples of analog signals include an analog clock that has its hands move smoothly around its face, a thermometer reading temperature values in a room, film photography capturing lighting and colors on film to be developed, and old telephone lines that carried analog signals with distortions and noise before they were transitioned to digital lines.
+Two states that can be conveyed by a digital signal are on or off, 1 or 0, and this can be used to encode information using pulse width modulation, as well as binary code. These signals are much less susceptible to noise interference and degradation.
 
 c.      What happens to the Serial Monitor Refresh rate as you move the potentiometer to control the LED blinking time?
-Changes based on the adjustment of the potentiometer. CCW reduces the serial monitor refresh rate but increases the blinking, and CW increases the refresh rate but decreases it blinking.
+We found it changes based on the adjustment of the potentiometer. CCW reduces the serial monitor refresh rate but increases the blinking, and CW increases the refresh rate but decreases it blinking.
 
 ***
 __Part 3 Discussion Questions__
 ***
 
 a.     Does the LED turn on immediately after blocking the light? What about when you remove the object blocking the light, does the LED turn off immediately? Why?
-Based on the room brightness, the max value detected was 956 and the minimum value detected when covered with a black pen cap was 1. A photoresistor measures light and the code connects that value to the serial refresh rate.
+There was a slight delay, as the photoresistor had a period of ramping up values from low brightness to high brightness when exposed to light, and this combined with processing time for the Arduino IDE gave us a very slight pause that was noticeable but still very fast. The same was true for decreasing brightness. Possibly if we had tweaked the range where it would  respond to the changes in values we could have better figured out how much the photoresistor was causing a delay.
 
 ***
 __Part 4 Discussion Questions__
+
+
 ***
 
 Connect the oscilloscope to the LED pin and observe and record what happens to the signal and the LED brightness when you turn the knob of the potentiometer.
