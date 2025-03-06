@@ -5,7 +5,9 @@ By: Zachary Lloyd, Andrew Meade, Z Uruakpa
 ***
 ## Summary
 
+In this lab, we worked with the Arduino platform to control an LED using different input methods, including a potentiometer and a photoresistor. The goal was to learn how to program the RedBoard (Arduino UNO) using the Arduino IDE, explore analog-to-digital signal conversion, and understand Pulse Width Modulation (PWM) for controlling LED brightness. The lab was divided into four parts: blinking an LED, controlling the LED blink rate with a potentiometer, using a photoresistor to turn the LED on and off based on light levels, and dimming the LED using PWM.
 
+In Part 1, we uploaded the basic "Blink" example code to the RedBoard and observed the LED blinking at a set delay. We then experimented with reducing the delay to explore the concept of persistence of vision. In Part 2, we replaced the fixed delay with a potentiometer to control the blink rate by reading analog values from the potentiometer and converting them into digital signals. Part 3 introduced a photoresistor to control the LED based on ambient light, simulating a night-light. Finally, in Part 4, we used PWM to dim the LED by mapping the potentiometer's analog input to a PWM output, allowing us to adjust the LED's brightness smoothly. Throughout the lab, we learned how to assemble circuits, write and modify code, and observe the behavior of the LED under different conditions.
 
 
 
@@ -154,6 +156,9 @@ The signal has a wider pulse width or thinner based on the turning potentiometer
 ***
 ## Conclusion
 
+This lab helped us understand several key concepts in working with microcontrollers and electronics. First, we learned how to use the Arduino IDE to write and upload code to the RedBoard, as well as how to use the serial monitor to debug and observe analog input values. The lab also clarified the difference between analog and digital signals—analog signals, like those from the potentiometer and photoresistor, have a continuous range of values, while digital signals are discrete (on/off). By converting analog inputs to digital outputs, we were able to control the LED in various ways, such as adjusting its blink rate or brightness.
+
+One of the most interesting parts of the lab was using PWM to dim the LED. By mapping the potentiometer's analog input (0–1023) to a PWM output (0–255), we could control the LED's brightness smoothly. This demonstrated how digital systems can simulate analog behavior. Additionally, working with the photoresistor showed how sensors can interact with the environment, as the LED turned on automatically in low light. Overall, this lab gave us a better understanding of how to use the Arduino platform to build and control circuits, and it highlighted the importance of combining hardware and software to achieve specific outcomes.
 
 
 
