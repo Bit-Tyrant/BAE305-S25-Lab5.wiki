@@ -55,14 +55,6 @@ The circuits and the program was set up in alignment with
 
 *Image 2.* The circuit setup for Part 2, as depicted by Dr. Jarro on the whiteboard
 
-### Part 3
-
-
-
-
-
-### Part 4
-
 
 ## Test Equipment
 ***
@@ -96,7 +88,7 @@ The second part of the lab used the same circuit schematic as Part 1 but require
 
 ### Part 3
 In part 3, we followed the lab instructions by "using the same program from part 2 and replacing the potentiometer with a photoresistor in series with a 10kΩ resistor."
-We then attempted to find the minimum and maximum analog values given by the photoresistor by blocking it with different objects. We found that blocking the photoresistor with a black pen cap gave us our minimum value of 0 and leaving the photoresistor unobstructed gave us a maximum value of 255
+We then attempted to find the minimum and maximum analog values given by the photoresistor by blocking it with different objects. We found that blocking the photoresistor with a black pen cap gave us our minimum value of 1 and leaving the photoresistor unobstructed gave us a maximum value of 956
 Lastly, we adjusted our code (as required per lab instructions) using if else statements to turn the LED on only when brightness levels were low as sensed by the photoresistor. This was repeated and worked perfectly each time.
 
 ### Part 4
