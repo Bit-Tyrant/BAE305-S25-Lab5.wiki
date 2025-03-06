@@ -1,17 +1,14 @@
 # Lab 
-***
 
 By: Zachary Lloyd, Andrew Meade, Z Uruakpa
 
 ***
 ## Summary
-***
 
 
 
 ***
 ## Materials
-***
 
 •	A 330Ω resistor
 
@@ -38,35 +35,27 @@ By: Zachary Lloyd, Andrew Meade, Z Uruakpa
 
 ***
 ## Assembly Procedures
-***
-
-***
 ### Part 1
-***
+
 The circuits and the program was set up in alignment with 
 
 <img src=https://github.com/user-attachments/assets/80ae837e-4e65-45e1-b14d-66983d44be7f width=25%>
 
 *Image 1.* The circuit setup for Part 1, as depicted by Dr. Jarro on the whiteboard.
 
-***
+
 ### Part 2
-***
 
 <img src=https://github.com/user-attachments/assets/ef9f782e-d7cd-409d-9127-90daf088d06e width=25%>
 
 *Image 2.* The circuit setup for Part 2, as depicted by Dr. Jarro on the whiteboard
 
-***
 ### Part 3
-***
 
 
-***
 ### Part 4
-***
 
-***
+
 ## Test Equipment
 ***
 
@@ -78,21 +67,14 @@ The circuits and the program was set up in alignment with
 
 ***
 ## Test Procedure and Results
-***
- 
-***
 ### Part 1
-***
 The first part of the lab required students to create a blinking LED code. We did this with a simple assembled circuit comprising of an LED and 330Ω resistor connected in series to ground and pin 13 (as shown in the image below)
-We used our aduino uno program to set up a blinking LED code and adjusted the delay in the code to a point where the light was still blinking but appeared to be still illuminated, after some trial and error, the value that gave the desired results was 12
+We used our arduino uno program to set up a blinking LED code and adjusted the delay in the code to a point where the light was still blinking but appeared to be still illuminated. After some trial and error, the value that gave the desired results was 12
 
 <img src=https://github.com/user-attachments/assets/d70e2625-8bf1-456c-92da-ec89b4b787b1 width=25%>
 
 *Image 3.* Blinking LED
-
-***
 ### Part 2
-***
 The second part of the lab used the same circuit schematic as Part 1 but required us to connect a potentiometer to the circuit. Our code was adjusted to accommodate and register the potentiometer to control the LEd and our Baud Rate was confirmed to be 9600bps on the serial monitor as required from the lab instructions
 
 
@@ -104,16 +86,12 @@ The second part of the lab used the same circuit schematic as Part 1 but require
 
 *Image 5.* Potentiometer controlled, LED bright.
 
-***
 ### Part 3
-***
 In part 3, we followed the lab instructions by "using the same program from part 2 and replacing the potentiometer with a photoresistor in series with a 10kΩ resistor."
 We then attempted to find the minimum and maximum analog values given by the photoresistor by blocking it with different objects. We found that blocking the photoresistor with a black pen cap gave us our minimum value of 0 and leaving the photoresistor unobstructed gave us a maximum value of 255
 Lastly, we adjusted our code (as required per lab instructions) using if else statements to turn the LED on only when brightness levels were low as sensed by the photoresistor. This was repeated and worked perfectly each time.
 
-***
 ### Part 4
-***
 Repeating the same circuit from part 2 and changing the LED pin to PWM capable on, the team was able to map voltage values from the potentiometer to values between 0 to 255 using the given function map.
 The team then went ahead to observe its signal using an oscilloscope with different adjusted brightness levels of the LED
 
@@ -124,7 +102,6 @@ The team then went ahead to observe its signal using an oscilloscope with differ
 
 ***
 ## Discussion
-***
 
 ***
 __Part 1 Discussion Questions__
