@@ -114,7 +114,8 @@ Lastly, we adjusted our code (as required per lab instructions) using if else st
 ***
 ### Part 4
 ***
-Repeating the same circuit from part 2 and changing the LED 
+Repeating the same circuit from part 2 and changing the LED pin to PWM capable on, the team was able to map voltage values from the potentiometer to values between 0 to 255 using the given function map.
+The team then went ahead to observe its signal using an oscilloscope with different adjusted brightness levels of the LED
 
 <img src=https://github.com/user-attachments/assets/1dd60698-d97c-4953-895b-9403840bc07b width=25%>
 
