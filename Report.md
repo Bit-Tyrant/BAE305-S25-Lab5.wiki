@@ -83,7 +83,8 @@ The circuits and the program was set up in alignment with
 ***
 ### Part 1
 ***
-The first part of the lab required students to create a blinking LED code. We did this with a simple assembled circuit comprising of an LED, resistor  by assembling the redboard with an LED, 
+The first part of the lab required students to create a blinking LED code. We did this with a simple assembled circuit comprising of an LED and 330Ω resistor connected in series to ground and pin 13 (as shown in the image below)
+We used our aduino uno program to set up a blinking LED code and adjusted the delay in the code to a point where the light was still blinking but appeared to be still illuminated, after some trial and error, the value that gave the desired results was 12
 
 <img src=https://github.com/user-attachments/assets/d70e2625-8bf1-456c-92da-ec89b4b787b1 width=25%>
 
@@ -92,6 +93,8 @@ The first part of the lab required students to create a blinking LED code. We di
 ***
 ### Part 2
 ***
+The second part of the lab used the same circuit schematic as Part 1 but required us to connect a potentiometer to the circuit. Our code was adjusted to accommodate and register the potentiometer to control the LEd and our Baud Rate was confirmed to be 9600bps on the serial monitor as required from the lab instructions
+
 
 <img src=https://github.com/user-attachments/assets/7dcfa8f1-f0b2-4c22-87d7-7920d059c6fd width=25%>
 
@@ -104,10 +107,14 @@ The first part of the lab required students to create a blinking LED code. We di
 ***
 ### Part 3
 ***
+In part 3, we followed the lab instructions by "using the same program from part 2 and replacing the potentiometer with a photoresistor in series with a 10kΩ resistor."
+We then attempted to find the minimum and maximum analog values given by the photoresistor by blocking it with different objects. We found that blocking the photoresistor with a black pen cap gave us our minimum value of 0 and leaving the photoresistor unobstructed gave us a maximum value of 255
+Lastly, we adjusted our code (as required per lab instructions) using if else statements to turn the LED on only when brightness levels were low as sensed by the photoresistor. This was repeated and worked perfectly each time.
 
 ***
 ### Part 4
 ***
+Repeating the same circuit from part 2 and changing the LED 
 
 <img src=https://github.com/user-attachments/assets/1dd60698-d97c-4953-895b-9403840bc07b width=25%>
 
