@@ -57,10 +57,12 @@ For part 1, we assembled a circuit with a 330 Ohm resistor and LED in series, co
 
 We kept our original circuit intact, while adding a potentiometer connected to power, ground and A0 on our RedBoard.
 
-###Part 3
+### Part 3
+
 We replaced our potentiometer with a photoresistor in series with a 10k Ohm resistor.
 
-###Part 4
+### Part 4
+
 We used the circuit as above, but witched our LED to be connected to a PWM pin on the RedBoard.
 
 ## Test Equipment
