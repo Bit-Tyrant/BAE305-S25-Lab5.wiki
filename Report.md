@@ -159,11 +159,6 @@ There was a slight delay, as the photoresistor had a period of ramping up values
 __Part 4 Discussion Questions__
 
 When the oscilloscope is connected to the LED pin, a square wave signal with a varying duty cycle is observed. As the potentiometer knob is turned, the duty cycle of the PWM signal changes proportionally. At the lowest potentiometer setting, the duty cycle is 0%, and the LED is off. As the potentiometer is turned, the duty cycle increases, and the LED brightness increases accordingly. The frequency of the PWM signal remains constant throughout, but the brightness of the LED changes smoothly with the duty cycle. This demonstrates how PWM can simulate analog behavior (like dimming an LED) using a digital signal.
-***
-
-Connect the oscilloscope to the LED pin and observe and record what happens to the signal and the LED brightness when you turn the knob of the potentiometer.
-The signal has a wider pulse width or thinner based on the turning potentiometer. The LED was brighter as the top pulse width grew wider, and dimmer as the top pulse grew thinner.
-
 
 ***
 ## Conclusion
