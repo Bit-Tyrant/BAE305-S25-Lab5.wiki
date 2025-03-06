@@ -95,82 +95,16 @@ The second part of the lab used the same circuit schematic as Part 1 but require
 
 *Image 5.* Potentiometer controlled, LED bright.
 
-Below is our modified code used to operate the LED with the potentiometer:
-
-// the setup function runs once when you press reset or power the board
-void setup() {
-  // initialize serial communication at 9600 bits per second:
-  Serial.begin(9600);
-
-
-  // initialize digital pin LED_BUILTIN as an output:
-  pinMode(LED_BUILTIN, OUTPUT);
-}
-
-
-// the loop function runs over and over again forever
-void loop() {
-  // Read the analog input on pin A0
-  int sensorValue = analogRead(A0);
-
-
-  // Print the potentiometer value to the Serial Monitor
-  Serial.println(sensorValue);
-
-
-  // Map the potentiometer value (0-1023) to a delay range (100 ms to 1000 ms)
-  int blinkDelay = map(sensorValue, 0, 1023, 100, 1000);
-
-
-  // Blink the LED with the delay set by the potentiometer
-  digitalWrite(LED_BUILTIN, HIGH);  // turn the LED on (HIGH is the voltage level)
-  delay(blinkDelay);                // wait for the mapped delay time
-  digitalWrite(LED_BUILTIN, LOW);   // turn the LED off by making the voltage LOW
-  delay(blinkDelay);                // wait for the mapped delay time
-}
-
+![Screenshot 2025-03-05 215055](https://github.com/user-attachments/assets/be353923-b0eb-4c2d-acda-0b00c970ec75)
+*Image 6.*  Modified Code used to turnn LED on and off with potentiometer.
 
 ### Part 3
 In part 3, we followed the lab instructions by "using the same program from part 2 and replacing the potentiometer with a photoresistor in series with a 10kΩ resistor."
 We then attempted to find the minimum and maximum analog values given by the photoresistor by blocking it with different objects. We found that blocking the photoresistor with a black pen cap gave us our minimum value of 1 and leaving the photoresistor unobstructed gave us a maximum value of 956
-Lastly, we adjusted our code using if else statements to turn the LED on only when brightness levels were low as sensed by the photoresistor, to simulate a night light. This was repeated and worked perfectly several times. Below is our modified "Night Light" Code:
+Lastly, we adjusted our code using if else statements to turn the LED on only when brightness levels were low as sensed by the photoresistor, to simulate a night light. This was repeated and worked perfectly several times. 
 
-// the setup function runs once when you press reset or power the board
-void setup() {
-  // initialize serial communication at 9600 bits per second:
-  Serial.begin(9600);
-
-
-  // initialize digital pin LED_BUILTIN as an output:
-  pinMode(LED_BUILTIN, OUTPUT);
-}
-
-
-// the loop function runs over and over again forever
-void loop() {
-  // Read the analog input on pin A0
-  int sensorValue = analogRead(A0);
-
-
-  // Print the potentiometer value to the Serial Monitor
-  Serial.println(sensorValue);
-
-
-  // Map the potentiometer value (0-1023) to a delay range (100 ms to 1000 ms)
-  int blinkDelay = map(sensorValue, 0, 1023, 100, 1000);
-  // initialize digital pin LED_BUILTIN as an output.
-
-
-  if (blinkDelay<100)
-  {
-    digitalWrite(LED_BUILTIN, HIGH);
-  }
-  else
-  {
-   digitalWrite(LED_BUILTIN, LOW);
-  }
-}
-
+![PArt 3](https://github.com/user-attachments/assets/24e5ba63-96a2-4b83-b777-fd90bb321c8a)
+*Image 7.* Our modfied "Night Light" code.
 
 ### Part 4
 Repeating the same circuit from part 2 and changing the LED pin to PWM capable on, our team was able to map voltage values from the potentiometer to values between 0 to 255 using the given function map. This allowed us to use the analog input of adjusting the potentiometer to convert to a digital PWM signal so we could smoothly raise and lower the brightness of the LED.
@@ -178,49 +112,10 @@ The team then went ahead to observe its signal using an oscilloscope with differ
 
 <img src=https://github.com/user-attachments/assets/1dd60698-d97c-4953-895b-9403840bc07b width=25%>
 
-*Image 6.* Oscilloscope reading the signal of the potentiometer, demonstrating the steps of PWM.
+*Image 8.* Oscilloscope reading the signal of the potentiometer, demonstrating the steps of PWM.
 
-Below is our modified code for adjusting LED brightness with the potentiometer:
-
-// the setup function runs once when you press reset or power the board
-void setup() {
-  // initialize serial communication at 9600 bits per second:
-  Serial.begin(9600);
-
-
-
-
-  // initialize digital pin LED_BUILTIN as an output:
-  pinMode(PIN6, OUTPUT);
-}
-
-
-
-
-// the loop function runs over and over again forever
-void loop() {
-  // Read the analog input on pin A0
-  int sensorValue = analogRead(A0);
-
-
-
-
-  // Print the potentiometer value to the Serial Monitor
-  Serial.println(sensorValue);
-
-
-
-
-  // Map the potentiometer value (0-1023) to a delay range (100 ms to 1000 ms)
-  int blinkDelay = map(sensorValue, 0, 1023, 0, 255);
-
-
-
-
-analogWrite(PIN6, blinkDelay);
-}
-
-
+![PArt 4](https://github.com/user-attachments/assets/66a13e97-bf84-41dc-af36-a57823a1c10b)
+*Image 9.* Our modified code to control LED brightness with Potentiometer.
 
 ***
 ## Discussion
@@ -263,7 +158,7 @@ There was a slight delay, as the photoresistor had a period of ramping up values
 ***
 __Part 4 Discussion Questions__
 
-
+When the oscilloscope is connected to the LED pin, a square wave signal with a varying duty cycle is observed. As the potentiometer knob is turned, the duty cycle of the PWM signal changes proportionally. At the lowest potentiometer setting, the duty cycle is 0%, and the LED is off. As the potentiometer is turned, the duty cycle increases, and the LED brightness increases accordingly. The frequency of the PWM signal remains constant throughout, but the brightness of the LED changes smoothly with the duty cycle. This demonstrates how PWM can simulate analog behavior (like dimming an LED) using a digital signal.
 ***
 
 Connect the oscilloscope to the LED pin and observe and record what happens to the signal and the LED brightness when you turn the knob of the potentiometer.
