@@ -48,13 +48,20 @@ The circuits and the program was set up in alignment with
 
 *Image 1.* The circuit setup for Part 1, as depicted by Dr. Jarro on the whiteboard.
 
-
+For part 1, we assembled a circuit with a 330 Ohm resistor and LED in series, connected to our RedBoard as shown. 
 ### Part 2
 
 <img src=https://github.com/user-attachments/assets/ef9f782e-d7cd-409d-9127-90daf088d06e width=25%>
 
 *Image 2.* The circuit setup for Part 2, as depicted by Dr. Jarro on the whiteboard
 
+We kept our original circuit intact, while adding a potentiometer connected to power, ground and A0 on our RedBoard.
+
+###Part 3
+We replaced our potentiometer with a photoresistor in series with a 10k Ohm resistor.
+
+###Part 4
+We used the circuit as above, but witched our LED to be connected to a PWM pin on the RedBoard.
 
 ## Test Equipment
 ***
@@ -69,7 +76,7 @@ The circuits and the program was set up in alignment with
 ## Test Procedure and Results
 ### Part 1
 The first part of the lab required students to create a blinking LED code. We did this with a simple assembled circuit comprising of an LED and 330Ω resistor connected in series to ground and pin 13 (as shown in the image below)
-We used our arduino uno program to set up a blinking LED code and adjusted the delay in the code to a point where the light was still blinking but appeared to be still illuminated. After some trial and error, the value that gave the desired results was 12
+We used our arduino uno program to run the example code 'Blink' and adjusted the delay in the code to a point where the light was still blinking but appeared to be constantly illuminated because of persistence of vision. After some trial and error, the value that gave the desired results was 12 blinks per second. Any slower, and the LED would appear to be blinking visibly as we had gone beyond the rate for persistence of vision.
 
 <img src=https://github.com/user-attachments/assets/d70e2625-8bf1-456c-92da-ec89b4b787b1 width=25%>
 
